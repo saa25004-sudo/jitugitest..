@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>愛媛県西条市 特産品紹介</title>
+    <style>
+        /* 全体のスタイル（和モダンな配色） */
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif;
+            background-color: #fcfaf2; /* 上品な生成り色 */
+            color: #2b2b2b;
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        /* ヘッダー */
+        header {
+            background-color: #4a3b32; /* 石鎚黒茶をイメージした深い茶色 */
+            color: #ffffff;
+            text-align: center;
+            padding: 40px 20px;
+            margin-bottom: 30px;
+            border-bottom: 5px solid #5d7860; /* お茶の葉の緑 */
+        }
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+        /* 特産品紹介カード */
+        .card {
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 6px solid #5d7860;
+        }
+        .card h2 {
+            color: #4a3b32;
+            font-size: 22px;
+            margin-top: 0;
+        }
+        /* ボタンのスタイル */
+        .btn-container {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .link-button {
+            display: inline-block;
+            background-color: #c97a3e; /* アクセントになる明るい茶・柿色 */
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 35px;
+            font-weight: bold;
+            border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(199, 122, 62, 0.3);
+            transition: all 0.3s ease;
+        }
+        /* マウスを乗せたときの動き */
+        .link-button:hover {
+            background-color: #b0652f;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(199, 122, 62, 0.4);
+        }
+        footer {
+            text-align: center;
+            font-size: 12px;
+            color: #888888;
+            margin-top: 50px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>愛媛県西条市 特産品案内</h1>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>石鎚黒茶（いしづちくろちゃ）</h2>
+            <p>愛媛県西条市に古くから伝わる「石鎚黒茶」は、日本に数少ない一風変わった後発酵茶です。職人の手によって「糸状菌による発酵」と「乳酸菌による発酵」の二段階の発酵を経て作られます。</p>
+            <p>黄金色の美しい色合いと、独特のすっきりとした爽やかな酸味が特徴で、一度飲むとクセになる深い味わいを持っています。生産量が少なく一時は存続が危ぶまれたことから「幻のお茶」とも呼ばれています。</p>
+        </section>
+
+        <div class="btn-container">
+            <a href="https://saijo-ah.esnet.ed.jp/" target="_blank" class="link-button">
+                石鎚黒茶についてもっと知る（西条農業高校HPへ）
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 西条市特産品紹介ページ</p>
+    </footer>
+
+</body>
+</html>
